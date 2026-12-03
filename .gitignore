@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+venv/
+.venv/
+backend/venv/
+
+# Secrets
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Fichiers générés
+*.pdf
